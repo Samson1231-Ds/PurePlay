@@ -1,0 +1,22 @@
+{
+  "name": "pureplay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0",
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.20",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.7",
+    "music-metadata": "^13.7.0",
+    "vite": "^6.0.11"
+  }
+}

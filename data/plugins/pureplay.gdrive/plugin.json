@@ -1,0 +1,32 @@
+{
+  "id": "pureplay.gdrive",
+  "name": "Google Drive",
+  "version": "1.0.0",
+  "author": "PurePlay",
+  "description": "Stream audio from any Google Drive link (Anyone with the link) or sign in with a Drive OAuth token / API key.",
+  "main": "index.js",
+  "permissions": {
+    "network": [
+      "drive.google.com",
+      "www.googleapis.com",
+      "lh3.googleusercontent.com"
+    ]
+  },
+  "settings": [
+    {
+      "key": "driveLink",
+      "label": "Google Drive Folder or File Link",
+      "type": "text"
+    },
+    {
+      "key": "accessToken",
+      "label": "Google OAuth Access Token (optional)",
+      "type": "password"
+    },
+    {
+      "key": "apiKey",
+      "label": "Google Drive API Key (optional)",
+      "type": "password"
+    }
+  ]
+}

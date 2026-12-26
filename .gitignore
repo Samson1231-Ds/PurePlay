@@ -1,0 +1,24 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Large Native Binaries (fetched on setup)
+bin/*.exe
+bin/*.dll
+
+# Runtime Data & User Caches (keep built-in plugins & demo media)
+data/*
+!data/plugins/
+!data/Untitled Project 1.gif
+
+# Reference & Scratch Directories
+_reference_node/
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
